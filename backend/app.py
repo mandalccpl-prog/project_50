@@ -1,6 +1,6 @@
 from flask import Flask, request, jsonify
 from flask_cors import CORS
-from nlp_agent import NLPAgent
+from .nlp_agent import NLPAgent
 import logging
 
 import os
